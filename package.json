@@ -19,7 +19,7 @@
   ],
   "license": "MIT",
   "scripts": {
-    "build-bundle": "vue-cli-service build --target lib --name spacewind ./src/index.js"
+    "build-bundle": "node init && vue-cli-service build --target lib --name spacewind ./src/index.js"
   },
   "dependencies": {
     "@popperjs/core": "^2.5.3",
